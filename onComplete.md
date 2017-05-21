@@ -17,6 +17,6 @@ In this example, the method "onTweenComplete" is called after 5 seconds when the
 
 	private void onTweenComplete()
 	{
-		tweenSharp1.Paused = true;
+		// do something here
 	}
 
