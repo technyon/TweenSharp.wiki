@@ -25,6 +25,6 @@ object onUpdateParams<br>
 ## Static Methods
 [DC DelayedCall(float delay, Action callback)<br>
 DC DelayedCall(float delay, Action\<object> callback, object pars)](DelayedCall)<br>
-void KillAllDelayedCallsTo(Action callback)<br>
-void KillAllDelayedCallsTo(Action\<object> callback)<br>
+[void KillAllDelayedCallsTo(Action callback)<br>
+void KillAllDelayedCallsTo(Action\<object> callback)](KillAllDelayedCallsTo)<br>
 void Activate(Type pluginType)<br>
