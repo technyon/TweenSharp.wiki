@@ -29,3 +29,16 @@ DC DelayedCall(float delay, Action\<object> callback, object pars)](DelayedCall)
 [void KillAllDelayedCallsTo(Action callback)<br>
 void KillAllDelayedCallsTo(Action\<object> callback)](KillAllDelayedCallsTo)<br>
 [void Activate(Type pluginType)](Activate)<br>
+
+## Plugins
+TSPluginAlpha (alpha)<br>
+TSPluginAutoAlpha (autoAlpha)<br>
+TSPluginX (x)<br>
+TSPluginX (y)<br>
+TSPluginX (z)<br>
+TSPluginScaleX (scaleX)<br>
+TSPluginScaleY (scaleY)<br>
+TSPluginScaleZ (scaleZ)<br>
+TSPluginScale (scale)<br>
+TSPluginSizeDeltaX (sizeDeltaX)<br>
+TSPluginSizeDeltaY (sizeDeltaY)<br>
