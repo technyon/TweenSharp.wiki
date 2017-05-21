@@ -28,4 +28,4 @@ object onUpdateParams<br>
 DC DelayedCall(float delay, Action\<object> callback, object pars)](DelayedCall)<br>
 [void KillAllDelayedCallsTo(Action callback)<br>
 void KillAllDelayedCallsTo(Action\<object> callback)](KillAllDelayedCallsTo)<br>
-void Activate(Type pluginType)<br>
+[void Activate(Type pluginType)](Activate)<br>
