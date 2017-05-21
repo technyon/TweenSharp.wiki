@@ -31,8 +31,8 @@ void KillAllDelayedCallsTo(Action\<object> callback)](KillAllDelayedCallsTo)<br>
 [void Activate(Type pluginType)](Activate)<br>
 
 ## Plugins
-TSPluginAlpha (alpha)<br>
-TSPluginAutoAlpha (autoAlpha)<br>
+[TSPluginAlpha (alpha)](Alpha)<br>
+[TSPluginAutoAlpha (autoAlpha)](autoAlpha)<br>
 TSPluginX (x)<br>
 TSPluginX (y)<br>
 TSPluginX (z)<br>
