@@ -1,10 +1,10 @@
 ### Tween# Wiki
 
 ## Keywords
-[ease](ease)<br>
-[delay](delay)<br>
 [onComplete](onComplete)<br>
 [onCompleteParams](onCompleteParams)<br>
+[delay](delay)<br>
+[ease](ease)<br>
 [onUpdate](onUpdate)<br>
 [onUpdateParams](onUpdateParams)<br>
 
@@ -12,23 +12,23 @@
 [Action onComplete<br>
 Action\<object> onCompleteArg<br>
 object onCompleteParams](onCompleteProperties)<br>
-[float Progress](Progress)<br>
-[bool Paused](Paused)<br>
-[bool reversed](reversed)<br>
-[bool suppressEvents](suppressEvents)<br>
 [Action onUpdate<br>
 Action\<object> onUpdateArg<br>
 object onUpdateParams](onUpdateProperties)<br>
+[bool Paused](Paused)<br>
+[float Progress](Progress)<br>
+[bool reversed](reversed)<br>
+[bool suppressEvents](suppressEvents)<br>
 
 ## Methods
 [void Restart](Restart)<br>
 
 ## Static Methods
+[void Activate(Type pluginType)](Activate)<br>
 [DC DelayedCall(float delay, Action callback)<br>
 DC DelayedCall(float delay, Action\<object> callback, object pars)](DelayedCall)<br>
 [void KillAllDelayedCallsTo(Action callback)<br>
 void KillAllDelayedCallsTo(Action\<object> callback)](KillAllDelayedCallsTo)<br>
-[void Activate(Type pluginType)](Activate)<br>
 
 ## Plugins
 [TSPluginAlpha (alpha)](Alpha)<br>
