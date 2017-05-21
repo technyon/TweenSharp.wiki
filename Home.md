@@ -5,27 +5,27 @@
 [delay](delay)<br>
 [onComplete](onComplete)<br>
 [onCompleteParams](onCompleteParams)<br>
-onUpdate
-onUpdateParams
+onUpdate<br>
+onUpdateParams<br>
 
 ## Properties
 Action onComplete<br>
 Action<object> onCompleteArg<br>
 object onCompleteParams<br>
-float Progress
-bool Paused
-bool reversed
+float Progress<br>
+bool Paused<br>
+bool reversed<br>
 
-Action onUpdate
-Action<object> onUpdateArg
-object onUpdateParams
+Action onUpdate<br>
+Action<object> onUpdateArg<br>
+object onUpdateParams<br>
 
 ## Methods
-void Restart
+void Restart<br>
 
 ## Static Methods
-DC DelayedCall(float delay, Action callback)
-DC DelayedCall(float delay, Action<object> callback, object pars)
-void KillAllDelayedCallsTo(Action callback)
-void KillAllDelayedCallsTo(Action<object> callback)
-void Activate(Type pluginType)
+DC DelayedCall(float delay, Action callback)<br>
+DC DelayedCall(float delay, Action<object> callback, object pars)<br>
+void KillAllDelayedCallsTo(Action callback)<br>
+void KillAllDelayedCallsTo(Action<object> callback)<br>
+void Activate(Type pluginType)<br>
