@@ -20,7 +20,7 @@ Action\<object> onUpdateArg<br>
 object onUpdateParams<br>
 
 ## Methods
-void Restart<br>
+[void Restart](Restart)<br>
 
 ## Static Methods
 DC DelayedCall(float delay, Action callback)<br>
