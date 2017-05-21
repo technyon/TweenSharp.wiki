@@ -36,6 +36,9 @@ TSPluginAutoAlpha (autoAlpha)<br>
 TSPluginX (x)<br>
 TSPluginX (y)<br>
 TSPluginX (z)<br>
+TSPluginRotationX (rotationX)<br>
+TSPluginRotationY (rotationY)<br>
+TSPluginRotationZ (rotationZ)<br>
 TSPluginScaleX (scaleX)<br>
 TSPluginScaleY (scaleY)<br>
 TSPluginScaleZ (scaleZ)<br>
