@@ -10,14 +10,13 @@ onUpdateParams<br>
 
 ## Properties
 Action onComplete<br>
-Action<object> onCompleteArg<br>
+Action\<object> onCompleteArg<br>
 object onCompleteParams<br>
 float Progress<br>
 bool Paused<br>
 bool reversed<br>
-
 Action onUpdate<br>
-Action<object> onUpdateArg<br>
+Action\<object> onUpdateArg<br>
 object onUpdateParams<br>
 
 ## Methods
