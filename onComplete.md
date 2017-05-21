@@ -9,7 +9,7 @@ Example: "onComplete", onTweenCompete
 In this example, the method "onTweenComplete" is called after 5 seconds when the tween has finished playing.
 
 	Action onTweenComplete= this.onTweenComplete;
-	tweenSharp1 = new TweenSharp(planet1, 5f, new Dictionary<string, object>()
+	tweenSharp1 = new TweenSharp(gameObject, 5f, new Dictionary<string, object>()
 	{
 		{"x", 8f},
 		{"onComplete", onTweenComplete}
