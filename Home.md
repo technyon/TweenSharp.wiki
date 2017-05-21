@@ -29,7 +29,7 @@ object onUpdateParams](onUpdateProperties)<br>
 DC DelayedCall(float delay, Action\<object> callback, object pars)](DelayedCall)<br>
 [void KillAllDelayedCallsTo(Action callback)<br>
 void KillAllDelayedCallsTo(Action\<object> callback)](KillAllDelayedCallsTo)<br>
-[TweenSharp To(object target, float duration, Dictionary<string, object> args)]To
+[TweenSharp To(object target, float duration, Dictionary<string, object> args)](To)
 
 ## Plugins
 [TSPluginAlpha (alpha)](Alpha)<br>
