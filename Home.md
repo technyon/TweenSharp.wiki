@@ -33,7 +33,7 @@ void KillAllDelayedCallsTo(Action\<object> callback)](KillAllDelayedCallsTo)<br>
 ## Plugins
 [TSPluginAlpha (alpha)](Alpha)<br>
 [TSPluginAutoAlpha (autoAlpha)](autoAlpha)<br>
-TSPluginX (x)<br>
+[TSPluginX (x)<br>](x)
 TSPluginX (y)<br>
 TSPluginX (z)<br>
 TSPluginRotationX (rotationX)<br>
