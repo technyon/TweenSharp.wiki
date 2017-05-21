@@ -13,7 +13,7 @@ onUpdateParams<br>
 Action\<object> onCompleteArg<br>
 object onCompleteParams](onCompleteProperties)<br>
 [float Progress](Progress)<br>
-bool Paused<br>
+[bool Paused](Paused)<br>
 bool reversed<br>
 Action onUpdate<br>
 Action\<object> onUpdateArg<br>
