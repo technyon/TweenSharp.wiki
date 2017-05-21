@@ -16,6 +16,10 @@ float Progress
 bool Paused
 bool reversed
 
+Action onUpdate
+Action<object> onUpdateArg
+object onUpdateParams
+
 ## Methods
 void Restart
 
