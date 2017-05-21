@@ -34,8 +34,8 @@ void KillAllDelayedCallsTo(Action\<object> callback)](KillAllDelayedCallsTo)<br>
 [TSPluginAlpha (alpha)](Alpha)<br>
 [TSPluginAutoAlpha (autoAlpha)](autoAlpha)<br>
 [TSPluginX (x)<br>](x)
-TSPluginX (y)<br>
-TSPluginX (z)<br>
+[TSPluginX (y)](y)<br>
+[TSPluginX (z)](z)<br>
 TSPluginRotationX (rotationX)<br>
 TSPluginRotationY (rotationY)<br>
 TSPluginRotationZ (rotationZ)<br>
