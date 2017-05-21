@@ -9,9 +9,9 @@ onUpdate<br>
 onUpdateParams<br>
 
 ## Properties
-Action onComplete<br>
+[Action onComplete<br>
 Action\<object> onCompleteArg<br>
-object onCompleteParams<br>
+object onCompleteParams](onCompleteProperties)<br>
 float Progress<br>
 bool Paused<br>
 bool reversed<br>
