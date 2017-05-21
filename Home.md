@@ -5,7 +5,7 @@
 [delay](delay)<br>
 [onComplete](onComplete)<br>
 [onCompleteParams](onCompleteParams)<br>
-onUpdate<br>
+[onUpdate](onUpdate)<br>
 onUpdateParams<br>
 
 ## Properties
