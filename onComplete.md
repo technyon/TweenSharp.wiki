@@ -2,7 +2,7 @@
 
 Defines the method which is called after the tween has finished playing.
 
-Parameter: Action or Action<object>
+Parameter: Action or Action\<object>
 
 Example: "onComplete", onTweenCompete
 
