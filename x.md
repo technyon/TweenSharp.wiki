@@ -6,6 +6,7 @@ Tweens the x-coordinate of a GameObject, Transform or RectTransform. If the targ
 
 In the example below, the x-coordinate of the object is tweened from its current position to 8.
 
-	 TweenSharp tween = new TweenSharp(gameObject, 5f, new Dictionary<string, object>() { 
-	    {"x",8f}, 
+	 TweenSharp tween = new TweenSharp(gameObject, 5f, new 
+	 { 
+	    x = 8f, 
 	 });
