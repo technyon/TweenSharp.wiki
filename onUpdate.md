@@ -11,11 +11,11 @@ In this example, the method "onTweenUpdate" is called on every tween update and 
 	TweenSharp tween;
 
 	Action onTweenUpdate= this.onTweenUpdate;
-	tween = new TweenSharp(gameObject, 5f, new Dictionary<string, object>()
+	tween = new TweenSharp(gameObject, 5f, new
 	{
-		{"x", 8f},
-		{"onUpdate", onTweenUpdate}
-	} );
+		x = 8f,
+		onUpdate = new Action(onTweenUpdate)
+	});
 
 	private void onTweenUpdate()
 	{
