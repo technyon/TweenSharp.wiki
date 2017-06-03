@@ -6,7 +6,7 @@ Tweens the alpha value of a GameObject, Transform or RectTransform. The value sh
 
 The example below shows how to fade out an object from its current alpha value to 0.
 
-	 TweenSharp tween = new TweenSharp(gameObject, 5f, new Dictionary<string, object>() { 
-	    {"alpha", 0f}, 
-	    {"ease", Quad.EaseOut} 
+	 TweenSharp tween = new TweenSharp(gameObject, 5f, new 
+         { 
+	    "alpha" = 0f 
 	 });
