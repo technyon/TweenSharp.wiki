@@ -17,23 +17,22 @@ This example shows how to chain tweens without using a global reference to the o
 	{
 		GameObject gameObject = obj as GameObject;
 		Action<object> onTweenComplete= this.onTweenComplete2;
-		TweenSharp tween = new TweenSharp(gameObject, 3f, new Dictionary<string, object>()
+		TweenSharp tween = new TweenSharp(gameObject, 3f, new 
 		{
-			{"x", 8f},
-			{"onComplete", onTweenComplete},
-			{"onCompleteParams", gameObject}
+			x = 8f,
+			onComplete, new Action<object>(onTweenComplete),
+			onCompleteParams, gameObject
 		} );
 	}
 
 	private void onTweenComplete2(object obj)
 	{
 		GameObject gameObject = obj as GameObject;
-		Action<object> onTweenComplete= this.onTweenComplete1;
-		TweenSharp tween = new TweenSharp(gameObject, 3f, new Dictionary<string, object>()
+		TweenSharp tween = new TweenSharp(gameObject, 3f, new
 		{
-			{"x", -8f},
-			{"onComplete", onTweenComplete},
-			{"onCompleteParams", gameObject}
+			x = -8f,
+			onComplete, onTweenComplete,
+			onCompleteParams, gameObject
 		} );
 	}
 
