@@ -47,4 +47,4 @@ TSPluginScale (scale)<br>
 TSPluginSizeDeltaX (sizeDeltaX)<br>
 TSPluginSizeDeltaY (sizeDeltaY)<br><br>
 
-[About Me](AboutMe)br>
+[About Me](AboutMe)<br>
