@@ -25,11 +25,11 @@ object onUpdateParams](onUpdateProperties)<br>
 
 ## Static Methods
 [void Activate(Type pluginType)](Activate)<br>
-[DC DelayedCall(float delay, Action callback)<br>
-DC DelayedCall(float delay, Action\<object> callback, object pars)](DelayedCall)<br>
+[DC DelayedCall(float delay, Action callback, bool useFrames = false)<br>
+DC DelayedCall(float delay, Action\<object> callback, object pars, bool useFrames = false)](DelayedCall)<br>
 [void KillAllDelayedCallsTo(Action callback)<br>
 void KillAllDelayedCallsTo(Action\<object> callback)](KillAllDelayedCallsTo)<br>
-[TweenSharp To(object target, float duration, object args)](To)
+[TweenSharp To(object target, float duration, object args, bool useFrames = false)](To)
 
 ## Plugins
 [TSPluginAlpha (alpha)](Alpha)<br>
